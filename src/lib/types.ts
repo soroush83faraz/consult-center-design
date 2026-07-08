@@ -65,6 +65,17 @@ export interface Consultant {
   /** Consultant performance score 0–100 (satisfaction + adherence) */
   performance: number;
   yearsExperience: number;
+  /* ---- public profile fields (used by the marketing site) ---- */
+  /** Portrait path under /public, or omitted to fall back to a monogram */
+  avatar?: string;
+  /** Public rating 0–5 */
+  rating?: number;
+  reviewCount?: number;
+  /** Warm one-line intro shown on the public site */
+  blurb?: string;
+  sessionMode?: "in-person" | "online" | "both";
+  /** Human label for next opening, e.g. «شنبه و دوشنبه» */
+  nextAvailable?: string;
 }
 
 export interface EmergencyContact {

@@ -16,7 +16,7 @@ function isActive(pathname: string, href: string, match?: string) {
 export function SidebarBrand() {
   return (
     <Link
-      href="/"
+      href="/dashboard"
       className="flex items-center gap-3 rounded-xl px-2 py-1.5 transition-colors hover:bg-brand-50/60"
     >
       <span className="relative inline-flex h-10 w-10 items-center justify-center rounded-2xl bg-brand text-surface shadow-sm">

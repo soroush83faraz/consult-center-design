@@ -1,7 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Vazirmatn, Markazi_Text } from "next/font/google";
 import "./globals.css";
-import { AppShell } from "@/components/shell/app-shell";
 
 const vazir = Vazirmatn({
   subsets: ["arabic", "latin"],
@@ -18,9 +17,12 @@ const markazi = Markazi_Text({
 });
 
 export const metadata: Metadata = {
-  title: "آرام — سامانه مدیریت کلینیک روان",
+  title: {
+    default: "آرام — کلینیک سلامت روان",
+    template: "%s | کلینیک آرام",
+  },
   description:
-    "سامانه مدیریت جلسات، مراجعین و روند درمان برای کلینیک سلامت روان آرام.",
+    "کلینیک سلامت روان آرام؛ فضایی امن و محرمانه برای گفت‌وگو، مشاوره فردی، زوج‌درمانی و همراهی در مسیر آرامش. جلسات حضوری و آنلاین با مشاوران متخصص.",
 };
 
 export const viewport: Viewport = {
@@ -34,9 +36,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="fa" dir="rtl" className={`${vazir.variable} ${markazi.variable}`}>
-      <body className="min-h-screen font-sans antialiased">
-        <AppShell>{children}</AppShell>
-      </body>
+      <body className="min-h-screen font-sans antialiased">{children}</body>
     </html>
   );
 }

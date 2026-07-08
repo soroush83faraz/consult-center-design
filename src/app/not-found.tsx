@@ -12,14 +12,14 @@ export default function NotFound() {
         این صفحه پیدا نشد
       </h1>
       <p className="mt-2 max-w-sm text-sm text-ink-muted">
-        نشانی‌ای که دنبال آن بودید وجود ندارد یا جابه‌جا شده است. از داشبورد
+        نشانی‌ای که دنبال آن بودید وجود ندارد یا جابه‌جا شده است. از صفحه اصلی
         دوباره شروع کنید.
       </p>
       <Link
         href="/"
         className="mt-6 inline-flex h-11 items-center gap-2 rounded-xl bg-brand px-5 text-sm font-medium text-white shadow-sm transition-colors hover:bg-brand-600"
       >
-        بازگشت به داشبورد
+        بازگشت به صفحه اصلی
       </Link>
     </div>
   );

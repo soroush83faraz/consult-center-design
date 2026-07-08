@@ -22,7 +22,7 @@ export const NAV_GROUPS: { title: string; items: NavItem[] }[] = [
   {
     title: "مرور",
     items: [
-      { href: "/", label: "داشبورد", icon: LayoutDashboard },
+      { href: "/dashboard", label: "داشبورد", icon: LayoutDashboard },
       { href: "/today", label: "جلسات امروز", icon: Sun },
       { href: "/calendar", label: "تقویم جلسات", icon: CalendarDays },
     ],
