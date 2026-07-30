@@ -1,5 +1,8 @@
 import type { Consultant } from "../types";
 
+// تصاویر public با unoptimized از basePath پیروی نمی‌کنند؛ پیشوند را دستی اضافه می‌کنیم.
+const asset = (path: string) => `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}${path}`;
+
 export const consultants: Consultant[] = [
   {
     id: "c1",
@@ -16,7 +19,7 @@ export const consultants: Consultant[] = [
     weeklyBooked: 29,
     performance: 94,
     yearsExperience: 11,
-    avatar: "/consultants/c1.jpg",
+    avatar: asset("/consultants/c1.jpg"),
     rating: 4.9,
     reviewCount: 128,
     blurb:
@@ -39,7 +42,7 @@ export const consultants: Consultant[] = [
     weeklyBooked: 21,
     performance: 91,
     yearsExperience: 16,
-    avatar: "/consultants/c2.jpg",
+    avatar: asset("/consultants/c2.jpg"),
     rating: 4.8,
     reviewCount: 96,
     blurb:
@@ -62,7 +65,7 @@ export const consultants: Consultant[] = [
     weeklyBooked: 22,
     performance: 96,
     yearsExperience: 9,
-    avatar: "/consultants/c3.jpg",
+    avatar: asset("/consultants/c3.jpg"),
     rating: 5.0,
     reviewCount: 74,
     blurb:
@@ -85,7 +88,7 @@ export const consultants: Consultant[] = [
     weeklyBooked: 18,
     performance: 89,
     yearsExperience: 13,
-    avatar: "/consultants/c4.jpg",
+    avatar: asset("/consultants/c4.jpg"),
     rating: 4.7,
     reviewCount: 65,
     blurb:
@@ -108,7 +111,7 @@ export const consultants: Consultant[] = [
     weeklyBooked: 27,
     performance: 93,
     yearsExperience: 8,
-    avatar: "/consultants/c5.jpg",
+    avatar: asset("/consultants/c5.jpg"),
     rating: 4.9,
     reviewCount: 112,
     blurb:
@@ -131,7 +134,7 @@ export const consultants: Consultant[] = [
     weeklyBooked: 0,
     performance: 88,
     yearsExperience: 12,
-    avatar: "/consultants/c6.jpg",
+    avatar: asset("/consultants/c6.jpg"),
     rating: 4.8,
     reviewCount: 58,
     blurb:

@@ -1,6 +1,10 @@
 import { notFound } from "next/navigation";
-import { sessionById } from "@/lib/data";
+import { sessions, sessionById } from "@/lib/data";
 import { SessionDetail } from "./session-detail";
+
+export function generateStaticParams() {
+  return sessions.map((s) => ({ id: s.id }));
+}
 
 export default async function SessionPage({
   params,

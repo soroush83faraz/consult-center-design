@@ -1,6 +1,10 @@
 import { notFound } from "next/navigation";
-import { consultantById } from "@/lib/data";
+import { consultants, consultantById } from "@/lib/data";
 import { ConsultantDetail } from "./consultant-detail";
+
+export function generateStaticParams() {
+  return consultants.map((c) => ({ id: c.id }));
+}
 
 export default async function ConsultantPage({
   params,

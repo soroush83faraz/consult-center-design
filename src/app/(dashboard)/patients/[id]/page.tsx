@@ -1,6 +1,10 @@
 import { notFound } from "next/navigation";
-import { patientById } from "@/lib/data";
+import { patients, patientById } from "@/lib/data";
 import { PatientProfile } from "./patient-profile";
+
+export function generateStaticParams() {
+  return patients.map((p) => ({ id: p.id }));
+}
 
 export default async function PatientPage({
   params,
